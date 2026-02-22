@@ -62,6 +62,27 @@ answer, path = await agent.aquery("Complex multi-hop question?")
 
 See `example_openai.py` and `example_ollama.py` for full working examples.
 
+## Citations
+
+If you use this project, please cite both original papers:
+
+```bibtex
+@article{wang2025corag,
+  title={Chain-of-Retrieval Augmented Generation},
+  author={Wang, Liang and Chen, Haonan and Yang, Nan and Huang, Xiaolong and Dou, Zhicheng and Wei, Furu},
+  journal={arXiv preprint arXiv:2501.14342},
+  year={2025}
+}
+
+@inproceedings{guo2025lightrag,
+  title={LightRAG: Simple and Fast Retrieval-Augmented Generation},
+  author={Guo, Zirui and Xia, Lianghao and Yu, Yanhua and Ao, Tu and Huang, Chao},
+  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2025},
+  pages={10746--10761},
+  year={2025}
+}
+```
+
 ## Project structure
 
 ```
